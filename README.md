@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://gilangfaid.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-gilangfaid.vercel.app-050913?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://gilangfaid.my.id/"><img src="https://img.shields.io/badge/Portfolio-gilangfaid.my.id-050913?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 </p>
 
 ---
