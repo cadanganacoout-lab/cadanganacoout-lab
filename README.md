@@ -2,6 +2,12 @@
 <h3 align="center">SYS.ID / GF-01 — Building ideas, breaking limits.</h3>
 
 <p align="center">
+  <a href="https://github.com/cadanganacoout-lab">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Frontend+Developer+in+Progress;Exploring+React%2C+Next.js+%26+Vite;Always+Learning%2C+Always+Building" alt="Animated text: frontend development, React, Next.js, Vite, and continuous learning" />
+  </a>
+</p>
+
+<p align="center">
   A portfolio shaped by code, curiosity, and the drive to keep building.
 </p>
 
@@ -34,6 +40,16 @@
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+
+---
+
+### 📈 GitHub Activity
+
+<p align="center">
+  <a href="https://github.com/cadanganacoout-lab">
+    <img src="https://ghchart.rshah.org/cadanganacoout-lab" alt="GitHub contribution chart for cadanganacoout-lab" />
+  </a>
+</p>
 
 ---
 
