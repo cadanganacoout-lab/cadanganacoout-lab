@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://github.com/cadanganacoout-lab">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Frontend+Developer+in+Progress;Exploring+React%2C+Next.js+%26+Vite;Always+Learning%2C+Always+Building" alt="Animated text: frontend development, React, Next.js, Vite, and continuous learning" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=FullStack+JavaScript+Developer+in+Progress;Exploring+React%2C+Next.js+%26+Vite;Always+Learning%2C+Always+Building" alt="Animated text: frontend development, React, Next.js, Vite, and continuous learning" />
   </a>
 </p>
 
